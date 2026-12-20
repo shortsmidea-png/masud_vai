@@ -1,0 +1,4802 @@
+[
+{
+"text": "A",
+"start": 0.0,
+"end": 0.07
+},
+{
+"text": "duck",
+"start": 0.08,
+"end": 0.37
+},
+{
+"text": "that",
+"start": 0.41,
+"end": 0.7
+},
+{
+"text": "dives",
+"start": 0.73,
+"end": 1.09
+},
+{
+"text": "100",
+"start": 1.13,
+"end": 1.35
+},
+{
+"text": "metres",
+"start": 1.38,
+"end": 1.82
+},
+{
+"text": "under",
+"start": 1.86,
+"end": 2.23
+},
+{
+"text": "the",
+"start": 2.27,
+"end": 2.49
+},
+{
+"text": "sea.",
+"start": 2.51,
+"end": 2.8
+},
+{
+"text": "Its",
+"start": 3.46,
+"end": 3.86
+},
+{
+"text": "wings",
+"start": 3.9,
+"end": 4.57
+},
+{
+"text": "are",
+"start": 4.65,
+"end": 5.05
+},
+{
+"text": "flippers.",
+"start": 5.09,
+"end": 6.29
+},
+{
+"text": "A",
+"start": 6.89,
+"end": 6.92
+},
+{
+"text": "bird",
+"start": 6.93,
+"end": 7.08
+},
+{
+"text": "taller",
+"start": 7.1,
+"end": 7.34
+},
+{
+"text": "than",
+"start": 7.36,
+"end": 7.52
+},
+{
+"text": "a",
+"start": 7.54,
+"end": 7.58
+},
+{
+"text": "man.",
+"start": 7.58,
+"end": 7.74
+},
+{
+"text": "It",
+"start": 8.28,
+"end": 8.42
+},
+{
+"text": "cannot",
+"start": 8.43,
+"end": 8.83
+},
+{
+"text": "fly.",
+"start": 8.88,
+"end": 9.15
+},
+{
+"text": "It",
+"start": 9.63,
+"end": 9.89
+},
+{
+"text": "does",
+"start": 9.92,
+"end": 10.43
+},
+{
+"text": "not",
+"start": 10.49,
+"end": 10.87
+},
+{
+"text": "need",
+"start": 10.92,
+"end": 11.43
+},
+{
+"text": "to.",
+"start": 11.49,
+"end": 11.88
+},
+{
+"text": "A",
+"start": 12.33,
+"end": 12.38
+},
+{
+"text": "bird",
+"start": 12.38,
+"end": 12.55
+},
+{
+"text": "that",
+"start": 12.57,
+"end": 12.74
+},
+{
+"text": "stays",
+"start": 12.76,
+"end": 12.98
+},
+{
+"text": "at",
+"start": 13.0,
+"end": 13.09
+},
+{
+"text": "sea",
+"start": 13.09,
+"end": 13.22
+},
+{
+"text": "for",
+"start": 13.24,
+"end": 13.37
+},
+{
+"text": "years.",
+"start": 13.38,
+"end": 13.64
+},
+{
+"text": "It",
+"start": 14.13,
+"end": 14.31
+},
+{
+"text": "never",
+"start": 14.33,
+"end": 14.77
+},
+{
+"text": "touches",
+"start": 14.82,
+"end": 15.45
+},
+{
+"text": "land.",
+"start": 15.52,
+"end": 15.97
+},
+{
+"text": "One",
+"start": 16.51,
+"end": 16.77
+},
+{
+"text": "of",
+"start": 16.8,
+"end": 16.96
+},
+{
+"text": "them",
+"start": 16.98,
+"end": 17.32
+},
+{
+"text": "hunts",
+"start": 17.36,
+"end": 17.78
+},
+{
+"text": "its",
+"start": 17.83,
+"end": 18.08
+},
+{
+"text": "own",
+"start": 18.11,
+"end": 18.37
+},
+{
+"text": "cousins.",
+"start": 18.39,
+"end": 19.07
+},
+{
+"text": "Another",
+"start": 19.73,
+"end": 20.03
+},
+{
+"text": "one",
+"start": 20.07,
+"end": 20.2
+},
+{
+"text": "screams",
+"start": 20.21,
+"end": 20.52
+},
+{
+"text": "a",
+"start": 20.55,
+"end": 20.6
+},
+{
+"text": "warning,",
+"start": 20.6,
+"end": 20.95
+},
+{
+"text": "and",
+"start": 20.99,
+"end": 21.12
+},
+{
+"text": "fights",
+"start": 21.13,
+"end": 21.39
+},
+{
+"text": "back.",
+"start": 21.42,
+"end": 21.64
+},
+{
+"text": "All",
+"start": 22.03,
+"end": 22.08
+},
+{
+"text": "of",
+"start": 22.08,
+"end": 22.12
+},
+{
+"text": "them",
+"start": 22.12,
+"end": 22.19
+},
+{
+"text": "come",
+"start": 22.19,
+"end": 22.26
+},
+{
+"text": "from",
+"start": 22.27,
+"end": 22.34
+},
+{
+"text": "just",
+"start": 22.34,
+"end": 22.41
+},
+{
+"text": "two",
+"start": 22.42,
+"end": 22.47
+},
+{
+"text": "ducks.",
+"start": 22.47,
+"end": 22.57
+},
+{
+"text": "One",
+"start": 22.98,
+"end": 23.2
+},
+{
+"text": "male.",
+"start": 23.23,
+"end": 23.59
+},
+{
+"text": "One",
+"start": 23.96,
+"end": 25.33
+},
+{
+"text": "female.",
+"start": 25.48,
+"end": 28.69
+},
+{
+"text": "This",
+"start": 29.62,
+"end": 29.7
+},
+{
+"text": "is",
+"start": 29.71,
+"end": 29.75
+},
+{
+"text": "what",
+"start": 29.75,
+"end": 29.83
+},
+{
+"text": "happens",
+"start": 29.84,
+"end": 29.98
+},
+{
+"text": "when",
+"start": 30.0,
+"end": 30.08
+},
+{
+"text": "you",
+"start": 30.08,
+"end": 30.14
+},
+{
+"text": "leave",
+"start": 30.15,
+"end": 30.25
+},
+{
+"text": "them",
+"start": 30.26,
+"end": 30.34
+},
+{
+"text": "alone",
+"start": 30.35,
+"end": 30.45
+},
+{
+"text": "on",
+"start": 30.46,
+"end": 30.5
+},
+{
+"text": "an",
+"start": 30.51,
+"end": 30.55
+},
+{
+"text": "island",
+"start": 30.55,
+"end": 30.67
+},
+{
+"text": "for",
+"start": 30.68,
+"end": 30.74
+},
+{
+"text": "50",
+"start": 30.75,
+"end": 30.79
+},
+{
+"text": "million",
+"start": 30.79,
+"end": 30.93
+},
+{
+"text": "years.",
+"start": 30.95,
+"end": 31.07
+},
+{
+"text": "A",
+"start": 31.65,
+"end": 31.72
+},
+{
+"text": "storm",
+"start": 31.73,
+"end": 32.06
+},
+{
+"text": "hits",
+"start": 32.1,
+"end": 32.37
+},
+{
+"text": "a",
+"start": 32.4,
+"end": 32.46
+},
+{
+"text": "cargo",
+"start": 32.47,
+"end": 32.8
+},
+{
+"text": "ship.",
+"start": 32.84,
+"end": 33.18
+},
+{
+"text": "A",
+"start": 33.9,
+"end": 33.95
+},
+{
+"text": "crate",
+"start": 33.96,
+"end": 34.25
+},
+{
+"text": "falls",
+"start": 34.28,
+"end": 34.56
+},
+{
+"text": "into",
+"start": 34.59,
+"end": 34.82
+},
+{
+"text": "the",
+"start": 34.85,
+"end": 35.02
+},
+{
+"text": "sea.",
+"start": 35.04,
+"end": 35.26
+},
+{
+"text": "Inside",
+"start": 35.74,
+"end": 35.85
+},
+{
+"text": "are",
+"start": 35.86,
+"end": 35.92
+},
+{
+"text": "two",
+"start": 35.92,
+"end": 35.98
+},
+{
+"text": "ducks.",
+"start": 35.98,
+"end": 36.09
+},
+{
+"text": "A",
+"start": 36.44,
+"end": 36.47
+},
+{
+"text": "male",
+"start": 36.47,
+"end": 36.57
+},
+{
+"text": "and",
+"start": 36.58,
+"end": 36.65
+},
+{
+"text": "a",
+"start": 36.66,
+"end": 36.68
+},
+{
+"text": "female.",
+"start": 36.69,
+"end": 36.86
+},
+{
+"text": "The",
+"start": 37.41,
+"end": 37.56
+},
+{
+"text": "crate",
+"start": 37.58,
+"end": 37.84
+},
+{
+"text": "drifts",
+"start": 37.87,
+"end": 38.18
+},
+{
+"text": "for",
+"start": 38.22,
+"end": 38.37
+},
+{
+"text": "three",
+"start": 38.39,
+"end": 38.65
+},
+{
+"text": "days.",
+"start": 38.68,
+"end": 38.94
+},
+{
+"text": "Then",
+"start": 39.52,
+"end": 39.76
+},
+{
+"text": "it",
+"start": 39.79,
+"end": 39.91
+},
+{
+"text": "breaks",
+"start": 39.92,
+"end": 40.27
+},
+{
+"text": "apart",
+"start": 40.31,
+"end": 40.61
+},
+{
+"text": "on",
+"start": 40.64,
+"end": 40.76
+},
+{
+"text": "a",
+"start": 40.78,
+"end": 40.84
+},
+{
+"text": "beach.",
+"start": 40.84,
+"end": 41.2
+},
+{
+"text": "The",
+"start": 41.76,
+"end": 41.89
+},
+{
+"text": "ducks",
+"start": 41.91,
+"end": 42.12
+},
+{
+"text": "climb",
+"start": 42.14,
+"end": 42.36
+},
+{
+"text": "out.",
+"start": 42.38,
+"end": 42.55
+},
+{
+"text": "They",
+"start": 43.13,
+"end": 43.36
+},
+{
+"text": "are",
+"start": 43.38,
+"end": 43.55
+},
+{
+"text": "tired",
+"start": 43.56,
+"end": 43.84
+},
+{
+"text": "and",
+"start": 43.87,
+"end": 44.04
+},
+{
+"text": "thirsty.",
+"start": 44.06,
+"end": 44.5
+},
+{
+"text": "But",
+"start": 45.21,
+"end": 45.25
+},
+{
+"text": "they",
+"start": 45.25,
+"end": 45.3
+},
+{
+"text": "are",
+"start": 45.31,
+"end": 45.34
+},
+{
+"text": "alive.",
+"start": 45.35,
+"end": 45.42
+},
+{
+"text": "This",
+"start": 45.91,
+"end": 46.01
+},
+{
+"text": "island",
+"start": 46.02,
+"end": 46.16
+},
+{
+"text": "is",
+"start": 46.18,
+"end": 46.23
+},
+{
+"text": "old",
+"start": 46.23,
+"end": 46.31
+},
+{
+"text": "and",
+"start": 46.31,
+"end": 46.39
+},
+{
+"text": "big.",
+"start": 46.4,
+"end": 46.49
+},
+{
+"text": "It",
+"start": 47.03,
+"end": 47.17
+},
+{
+"text": "is",
+"start": 47.19,
+"end": 47.33
+},
+{
+"text": "the",
+"start": 47.34,
+"end": 47.56
+},
+{
+"text": "size",
+"start": 47.58,
+"end": 47.86
+},
+{
+"text": "of",
+"start": 47.9,
+"end": 48.04
+},
+{
+"text": "New",
+"start": 48.05,
+"end": 48.27
+},
+{
+"text": "Zealand.",
+"start": 48.29,
+"end": 48.86
+},
+{
+"text": "It",
+"start": 49.49,
+"end": 49.57
+},
+{
+"text": "has",
+"start": 49.58,
+"end": 49.69
+},
+{
+"text": "rivers,",
+"start": 49.7,
+"end": 49.97
+},
+{
+"text": "lakes",
+"start": 50.0,
+"end": 50.18
+},
+{
+"text": "and",
+"start": 50.2,
+"end": 50.32
+},
+{
+"text": "thick",
+"start": 50.33,
+"end": 50.52
+},
+{
+"text": "forest.",
+"start": 50.54,
+"end": 50.8
+},
+{
+"text": "It",
+"start": 51.48,
+"end": 51.61
+},
+{
+"text": "has",
+"start": 51.62,
+"end": 51.82
+},
+{
+"text": "fish",
+"start": 51.84,
+"end": 52.1
+},
+{
+"text": "in",
+"start": 52.13,
+"end": 52.26
+},
+{
+"text": "the",
+"start": 52.28,
+"end": 52.47
+},
+{
+"text": "sea",
+"start": 52.5,
+"end": 52.69
+},
+{
+"text": "and",
+"start": 52.71,
+"end": 52.91
+},
+{
+"text": "seeds",
+"start": 52.93,
+"end": 53.26
+},
+{
+"text": "on",
+"start": 53.29,
+"end": 53.42
+},
+{
+"text": "the",
+"start": 53.44,
+"end": 53.64
+},
+{
+"text": "ground.",
+"start": 53.66,
+"end": 54.11
+},
+{
+"text": "What",
+"start": 54.67,
+"end": 54.78
+},
+{
+"text": "it",
+"start": 54.79,
+"end": 54.85
+},
+{
+"text": "does",
+"start": 54.85,
+"end": 54.96
+},
+{
+"text": "not",
+"start": 54.98,
+"end": 55.06
+},
+{
+"text": "have",
+"start": 55.07,
+"end": 55.18
+},
+{
+"text": "is",
+"start": 55.19,
+"end": 55.24
+},
+{
+"text": "any",
+"start": 55.25,
+"end": 55.33
+},
+{
+"text": "other",
+"start": 55.34,
+"end": 55.48
+},
+{
+"text": "duck.",
+"start": 55.49,
+"end": 55.63
+},
+{
+"text": "And",
+"start": 56.01,
+"end": 56.17
+},
+{
+"text": "no",
+"start": 56.19,
+"end": 56.3
+},
+{
+"text": "hunters",
+"start": 56.31,
+"end": 56.7
+},
+{
+"text": "at",
+"start": 56.74,
+"end": 56.85
+},
+{
+"text": "all.",
+"start": 56.86,
+"end": 57.08
+},
+{
+"text": "The",
+"start": 57.71,
+"end": 58.01
+},
+{
+"text": "female",
+"start": 58.04,
+"end": 58.64
+},
+{
+"text": "lays",
+"start": 58.71,
+"end": 59.1
+},
+{
+"text": "ten",
+"start": 59.15,
+"end": 59.45
+},
+{
+"text": "eggs.",
+"start": 59.48,
+"end": 59.98
+},
+{
+"text": "Nothing",
+"start": 60.68,
+"end": 60.82
+},
+{
+"text": "eats",
+"start": 60.83,
+"end": 60.9
+},
+{
+"text": "them.",
+"start": 60.91,
+"end": 61.01
+},
+{
+"text": "Nine",
+"start": 61.37,
+"end": 61.67
+},
+{
+"text": "hatch.",
+"start": 61.7,
+"end": 62.14
+},
+{
+"text": "The",
+"start": 62.8,
+"end": 62.96
+},
+{
+"text": "ducks",
+"start": 62.98,
+"end": 63.25
+},
+{
+"text": "double",
+"start": 63.28,
+"end": 63.59
+},
+{
+"text": "every",
+"start": 63.63,
+"end": 63.89
+},
+{
+"text": "year.",
+"start": 63.92,
+"end": 64.19
+},
+{
+"text": "Soon",
+"start": 64.66,
+"end": 64.77
+},
+{
+"text": "there",
+"start": 64.78,
+"end": 64.92
+},
+{
+"text": "are",
+"start": 64.93,
+"end": 65.02
+},
+{
+"text": "hundreds.",
+"start": 65.03,
+"end": 65.27
+},
+{
+"text": "There",
+"start": 65.85,
+"end": 66.01
+},
+{
+"text": "are",
+"start": 66.03,
+"end": 66.13
+},
+{
+"text": "thousands.",
+"start": 66.14,
+"end": 66.46
+},
+{
+"text": "But",
+"start": 66.91,
+"end": 67.1
+},
+{
+"text": "there",
+"start": 67.12,
+"end": 67.45
+},
+{
+"text": "is",
+"start": 67.48,
+"end": 67.61
+},
+{
+"text": "a",
+"start": 67.63,
+"end": 67.69
+},
+{
+"text": "problem.",
+"start": 67.7,
+"end": 68.21
+},
+{
+"text": "They",
+"start": 68.77,
+"end": 68.91
+},
+{
+"text": "all",
+"start": 68.92,
+"end": 69.02
+},
+{
+"text": "come",
+"start": 69.03,
+"end": 69.17
+},
+{
+"text": "from",
+"start": 69.18,
+"end": 69.31
+},
+{
+"text": "the",
+"start": 69.33,
+"end": 69.43
+},
+{
+"text": "same",
+"start": 69.44,
+"end": 69.57
+},
+{
+"text": "two",
+"start": 69.59,
+"end": 69.69
+},
+{
+"text": "parents.",
+"start": 69.7,
+"end": 69.97
+},
+{
+"text": "Brothers",
+"start": 70.52,
+"end": 70.77
+},
+{
+"text": "breed",
+"start": 70.8,
+"end": 70.96
+},
+{
+"text": "with",
+"start": 70.98,
+"end": 71.11
+},
+{
+"text": "sisters.",
+"start": 71.12,
+"end": 71.38
+},
+{
+"text": "Some",
+"start": 71.83,
+"end": 71.88
+},
+{
+"text": "chicks",
+"start": 71.88,
+"end": 71.95
+},
+{
+"text": "are",
+"start": 71.95,
+"end": 71.99
+},
+{
+"text": "born",
+"start": 71.99,
+"end": 72.03
+},
+{
+"text": "weak.",
+"start": 72.04,
+"end": 72.09
+},
+{
+"text": "Many",
+"start": 72.53,
+"end": 72.73
+},
+{
+"text": "die",
+"start": 72.75,
+"end": 72.89
+},
+{
+"text": "young.",
+"start": 72.91,
+"end": 73.19
+},
+{
+"text": "But",
+"start": 73.68,
+"end": 74.16
+},
+{
+"text": "the",
+"start": 74.21,
+"end": 74.68
+},
+{
+"text": "strong",
+"start": 74.73,
+"end": 75.68
+},
+{
+"text": "ones",
+"start": 75.78,
+"end": 76.41
+},
+{
+"text": "live.",
+"start": 76.48,
+"end": 77.27
+},
+{
+"text": "They",
+"start": 77.85,
+"end": 78.04
+},
+{
+"text": "pass",
+"start": 78.06,
+"end": 78.25
+},
+{
+"text": "on",
+"start": 78.27,
+"end": 78.37
+},
+{
+"text": "strong",
+"start": 78.38,
+"end": 78.67
+},
+{
+"text": "genes.",
+"start": 78.7,
+"end": 78.99
+},
+{
+"text": "Within",
+"start": 79.64,
+"end": 79.74
+},
+{
+"text": "a",
+"start": 79.75,
+"end": 79.77
+},
+{
+"text": "few",
+"start": 79.77,
+"end": 79.82
+},
+{
+"text": "generations,",
+"start": 79.82,
+"end": 80.02
+},
+{
+"text": "the",
+"start": 80.04,
+"end": 80.09
+},
+{
+"text": "weak",
+"start": 80.09,
+"end": 80.16
+},
+{
+"text": "traits",
+"start": 80.17,
+"end": 80.26
+},
+{
+"text": "are",
+"start": 80.27,
+"end": 80.32
+},
+{
+"text": "gone.",
+"start": 80.33,
+"end": 80.41
+},
+{
+"text": "The",
+"start": 80.77,
+"end": 80.94
+},
+{
+"text": "population",
+"start": 80.96,
+"end": 81.52
+},
+{
+"text": "recovers.",
+"start": 81.59,
+"end": 82.1
+},
+{
+"text": "The",
+"start": 82.77,
+"end": 82.89
+},
+{
+"text": "island",
+"start": 82.9,
+"end": 83.13
+},
+{
+"text": "is",
+"start": 83.16,
+"end": 83.24
+},
+{
+"text": "now",
+"start": 83.24,
+"end": 83.36
+},
+{
+"text": "full",
+"start": 83.37,
+"end": 83.53
+},
+{
+"text": "of",
+"start": 83.55,
+"end": 83.62
+},
+{
+"text": "healthy",
+"start": 83.63,
+"end": 83.9
+},
+{
+"text": "ducks.",
+"start": 83.93,
+"end": 84.17
+},
+{
+"text": "Now",
+"start": 84.69,
+"end": 84.96
+},
+{
+"text": "there",
+"start": 84.99,
+"end": 85.43
+},
+{
+"text": "are",
+"start": 85.48,
+"end": 85.75
+},
+{
+"text": "millions",
+"start": 85.78,
+"end": 86.49
+},
+{
+"text": "of",
+"start": 86.57,
+"end": 86.75
+},
+{
+"text": "ducks.",
+"start": 86.77,
+"end": 87.3
+},
+{
+"text": "And",
+"start": 87.99,
+"end": 88.42
+},
+{
+"text": "they",
+"start": 88.47,
+"end": 89.04
+},
+{
+"text": "all",
+"start": 89.1,
+"end": 89.53
+},
+{
+"text": "eat",
+"start": 89.58,
+"end": 90.01
+},
+{
+"text": "the",
+"start": 90.05,
+"end": 90.48
+},
+{
+"text": "same",
+"start": 90.53,
+"end": 91.1
+},
+{
+"text": "food.",
+"start": 91.16,
+"end": 91.88
+},
+{
+"text": "The",
+"start": 92.56,
+"end": 92.63
+},
+{
+"text": "same",
+"start": 92.64,
+"end": 92.72
+},
+{
+"text": "weeds.",
+"start": 92.73,
+"end": 92.87
+},
+{
+"text": "The",
+"start": 93.25,
+"end": 93.41
+},
+{
+"text": "same",
+"start": 93.43,
+"end": 93.66
+},
+{
+"text": "shallow",
+"start": 93.68,
+"end": 94.07
+},
+{
+"text": "water.",
+"start": 94.11,
+"end": 94.45
+},
+{
+"text": "The",
+"start": 95.1,
+"end": 95.33
+},
+{
+"text": "same",
+"start": 95.35,
+"end": 95.65
+},
+{
+"text": "beaches.",
+"start": 95.69,
+"end": 96.29
+},
+{
+"text": "Food",
+"start": 97.01,
+"end": 97.22
+},
+{
+"text": "runs",
+"start": 97.24,
+"end": 97.45
+},
+{
+"text": "short.",
+"start": 97.47,
+"end": 97.79
+},
+{
+"text": "Fights",
+"start": 98.14,
+"end": 98.54
+},
+{
+"text": "break",
+"start": 98.58,
+"end": 98.91
+},
+{
+"text": "out.",
+"start": 98.95,
+"end": 99.22
+},
+{
+"text": "Ducklings",
+"start": 99.66,
+"end": 100.06
+},
+{
+"text": "starve.",
+"start": 100.1,
+"end": 100.41
+},
+{
+"text": "You",
+"start": 100.88,
+"end": 100.9
+},
+{
+"text": "see,",
+"start": 100.9,
+"end": 100.93
+},
+{
+"text": "when",
+"start": 100.93,
+"end": 100.96
+},
+{
+"text": "everyone",
+"start": 100.97,
+"end": 101.03
+},
+{
+"text": "fights",
+"start": 101.03,
+"end": 101.08
+},
+{
+"text": "for",
+"start": 101.08,
+"end": 101.11
+},
+{
+"text": "the",
+"start": 101.11,
+"end": 101.13
+},
+{
+"text": "same",
+"start": 101.13,
+"end": 101.16
+},
+{
+"text": "food,",
+"start": 101.17,
+"end": 101.2
+},
+{
+"text": "the",
+"start": 101.21,
+"end": 101.23
+},
+{
+"text": "winner",
+"start": 101.23,
+"end": 101.28
+},
+{
+"text": "is",
+"start": 101.28,
+"end": 101.3
+},
+{
+"text": "the",
+"start": 101.3,
+"end": 101.32
+},
+{
+"text": "one",
+"start": 101.32,
+"end": 101.35
+},
+{
+"text": "who",
+"start": 101.35,
+"end": 101.37
+},
+{
+"text": "eats",
+"start": 101.37,
+"end": 101.4
+},
+{
+"text": "something",
+"start": 101.41,
+"end": 101.47
+},
+{
+"text": "different.",
+"start": 101.48,
+"end": 101.56
+},
+{
+"text": "Think",
+"start": 102.07,
+"end": 102.17
+},
+{
+"text": "of",
+"start": 102.18,
+"end": 102.23
+},
+{
+"text": "a",
+"start": 102.23,
+"end": 102.25
+},
+{
+"text": "street",
+"start": 102.26,
+"end": 102.38
+},
+{
+"text": "with",
+"start": 102.4,
+"end": 102.48
+},
+{
+"text": "only",
+"start": 102.49,
+"end": 102.58
+},
+{
+"text": "burger",
+"start": 102.59,
+"end": 102.71
+},
+{
+"text": "shops.",
+"start": 102.73,
+"end": 102.85
+},
+{
+"text": "Every",
+"start": 103.44,
+"end": 103.57
+},
+{
+"text": "shop",
+"start": 103.58,
+"end": 103.69
+},
+{
+"text": "fights",
+"start": 103.7,
+"end": 103.85
+},
+{
+"text": "for",
+"start": 103.87,
+"end": 103.94
+},
+{
+"text": "the",
+"start": 103.95,
+"end": 104.03
+},
+{
+"text": "same",
+"start": 104.04,
+"end": 104.14
+},
+{
+"text": "customers.",
+"start": 104.15,
+"end": 104.41
+},
+{
+"text": "The",
+"start": 104.98,
+"end": 105.15
+},
+{
+"text": "first",
+"start": 105.17,
+"end": 105.45
+},
+{
+"text": "shop",
+"start": 105.48,
+"end": 105.7
+},
+{
+"text": "to",
+"start": 105.72,
+"end": 105.83
+},
+{
+"text": "sell",
+"start": 105.85,
+"end": 106.07
+},
+{
+"text": "something",
+"start": 106.09,
+"end": 106.6
+},
+{
+"text": "else",
+"start": 106.65,
+"end": 106.87
+},
+{
+"text": "wins.",
+"start": 106.9,
+"end": 107.18
+},
+{
+"text": "The",
+"start": 107.74,
+"end": 107.79
+},
+{
+"text": "ducks",
+"start": 107.8,
+"end": 107.89
+},
+{
+"text": "work",
+"start": 107.9,
+"end": 107.97
+},
+{
+"text": "this",
+"start": 107.98,
+"end": 108.06
+},
+{
+"text": "out.",
+"start": 108.06,
+"end": 108.14
+},
+{
+"text": "Not",
+"start": 108.5,
+"end": 108.81
+},
+{
+"text": "by",
+"start": 108.84,
+"end": 109.04
+},
+{
+"text": "thinking.",
+"start": 109.07,
+"end": 109.98
+},
+{
+"text": "By",
+"start": 110.69,
+"end": 111.01
+},
+{
+"text": "surviving.",
+"start": 111.05,
+"end": 112.64
+},
+{
+"text": "The",
+"start": 113.36,
+"end": 113.54
+},
+{
+"text": "ones",
+"start": 113.56,
+"end": 113.81
+},
+{
+"text": "that",
+"start": 113.83,
+"end": 114.08
+},
+{
+"text": "try",
+"start": 114.11,
+"end": 114.29
+},
+{
+"text": "new",
+"start": 114.31,
+"end": 114.5
+},
+{
+"text": "food",
+"start": 114.52,
+"end": 114.76
+},
+{
+"text": "live.",
+"start": 114.79,
+"end": 115.09
+},
+{
+"text": "The",
+"start": 115.74,
+"end": 115.92
+},
+{
+"text": "ones",
+"start": 115.94,
+"end": 116.17
+},
+{
+"text": "that",
+"start": 116.2,
+"end": 116.44
+},
+{
+"text": "do",
+"start": 116.47,
+"end": 116.58
+},
+{
+"text": "not,",
+"start": 116.6,
+"end": 116.84
+},
+{
+"text": "do",
+"start": 116.86,
+"end": 116.98
+},
+{
+"text": "not.",
+"start": 117.0,
+"end": 117.23
+},
+{
+"text": "And",
+"start": 117.75,
+"end": 117.77
+},
+{
+"text": "the",
+"start": 117.78,
+"end": 117.81
+},
+{
+"text": "island",
+"start": 117.81,
+"end": 117.86
+},
+{
+"text": "has",
+"start": 117.87,
+"end": 117.9
+},
+{
+"text": "plenty",
+"start": 117.9,
+"end": 117.96
+},
+{
+"text": "of",
+"start": 117.96,
+"end": 117.98
+},
+{
+"text": "new",
+"start": 117.98,
+"end": 118.01
+},
+{
+"text": "food.",
+"start": 118.01,
+"end": 118.06
+},
+{
+"text": "The",
+"start": 118.61,
+"end": 118.96
+},
+{
+"text": "sea.",
+"start": 119.0,
+"end": 119.46
+},
+{
+"text": "The",
+"start": 120.1,
+"end": 120.28
+},
+{
+"text": "cliffs.",
+"start": 120.3,
+"end": 120.72
+},
+{
+"text": "The",
+"start": 121.29,
+"end": 121.39
+},
+{
+"text": "deep",
+"start": 121.41,
+"end": 121.55
+},
+{
+"text": "forest.",
+"start": 121.57,
+"end": 121.82
+},
+{
+"text": "The",
+"start": 122.44,
+"end": 122.63
+},
+{
+"text": "ducks",
+"start": 122.66,
+"end": 122.98
+},
+{
+"text": "start",
+"start": 123.01,
+"end": 123.33
+},
+{
+"text": "to",
+"start": 123.37,
+"end": 123.5
+},
+{
+"text": "spread",
+"start": 123.51,
+"end": 123.9
+},
+{
+"text": "out.",
+"start": 123.94,
+"end": 124.2
+},
+{
+"text": "Some",
+"start": 124.77,
+"end": 124.88
+},
+{
+"text": "ducks",
+"start": 124.89,
+"end": 125.02
+},
+{
+"text": "swim",
+"start": 125.04,
+"end": 125.15
+},
+{
+"text": "out",
+"start": 125.16,
+"end": 125.24
+},
+{
+"text": "past",
+"start": 125.25,
+"end": 125.35
+},
+{
+"text": "the",
+"start": 125.37,
+"end": 125.45
+},
+{
+"text": "reef.",
+"start": 125.46,
+"end": 125.59
+},
+{
+"text": "Out",
+"start": 126.22,
+"end": 126.23
+},
+{
+"text": "there,",
+"start": 126.23,
+"end": 126.26
+},
+{
+"text": "the",
+"start": 126.26,
+"end": 126.28
+},
+{
+"text": "fish",
+"start": 126.28,
+"end": 126.3
+},
+{
+"text": "are",
+"start": 126.3,
+"end": 126.32
+},
+{
+"text": "many,",
+"start": 126.32,
+"end": 126.34
+},
+{
+"text": "and",
+"start": 126.34,
+"end": 126.36
+},
+{
+"text": "nobody",
+"start": 126.36,
+"end": 126.39
+},
+{
+"text": "else",
+"start": 126.39,
+"end": 126.41
+},
+{
+"text": "is",
+"start": 126.41,
+"end": 126.42
+},
+{
+"text": "hunting",
+"start": 126.42,
+"end": 126.45
+},
+{
+"text": "them.",
+"start": 126.46,
+"end": 126.48
+},
+{
+"text": "The",
+"start": 127.05,
+"end": 127.21
+},
+{
+"text": "ducks",
+"start": 127.23,
+"end": 127.5
+},
+{
+"text": "that",
+"start": 127.53,
+"end": 127.75
+},
+{
+"text": "dive",
+"start": 127.78,
+"end": 127.99
+},
+{
+"text": "deeper",
+"start": 128.02,
+"end": 128.35
+},
+{
+"text": "eat",
+"start": 128.38,
+"end": 128.55
+},
+{
+"text": "better.",
+"start": 128.57,
+"end": 128.95
+},
+{
+"text": "Their",
+"start": 129.5,
+"end": 129.57
+},
+{
+"text": "children",
+"start": 129.58,
+"end": 129.69
+},
+{
+"text": "dive",
+"start": 129.7,
+"end": 129.76
+},
+{
+"text": "deeper",
+"start": 129.77,
+"end": 129.85
+},
+{
+"text": "still.",
+"start": 129.86,
+"end": 129.95
+},
+{
+"text": "Over",
+"start": 130.49,
+"end": 130.54
+},
+{
+"text": "millions",
+"start": 130.54,
+"end": 130.64
+},
+{
+"text": "of",
+"start": 130.65,
+"end": 130.68
+},
+{
+"text": "years,",
+"start": 130.68,
+"end": 130.75
+},
+{
+"text": "the",
+"start": 130.76,
+"end": 130.8
+},
+{
+"text": "wings",
+"start": 130.8,
+"end": 130.86
+},
+{
+"text": "get",
+"start": 130.87,
+"end": 130.91
+},
+{
+"text": "short",
+"start": 130.91,
+"end": 130.97
+},
+{
+"text": "and",
+"start": 130.98,
+"end": 131.02
+},
+{
+"text": "stiff.",
+"start": 131.02,
+"end": 131.09
+},
+{
+"text": "The",
+"start": 131.52,
+"end": 131.66
+},
+{
+"text": "feet",
+"start": 131.68,
+"end": 131.86
+},
+{
+"text": "move",
+"start": 131.88,
+"end": 132.07
+},
+{
+"text": "back.",
+"start": 132.09,
+"end": 132.33
+},
+{
+"text": "The",
+"start": 132.92,
+"end": 133.04
+},
+{
+"text": "feathers",
+"start": 133.06,
+"end": 133.38
+},
+{
+"text": "turn",
+"start": 133.41,
+"end": 133.57
+},
+{
+"text": "tight",
+"start": 133.59,
+"end": 133.79
+},
+{
+"text": "and",
+"start": 133.81,
+"end": 133.93
+},
+{
+"text": "waterproof.",
+"start": 133.95,
+"end": 134.39
+},
+{
+"text": "Meet",
+"start": 135.03,
+"end": 135.43
+},
+{
+"text": "the",
+"start": 135.47,
+"end": 135.76
+},
+{
+"text": "Reef",
+"start": 135.8,
+"end": 136.19
+},
+{
+"text": "Diver.",
+"start": 136.23,
+"end": 136.82
+},
+{
+"text": "Its",
+"start": 137.36,
+"end": 137.8
+},
+{
+"text": "wings",
+"start": 137.85,
+"end": 138.59
+},
+{
+"text": "are",
+"start": 138.67,
+"end": 139.12
+},
+{
+"text": "flippers.",
+"start": 139.17,
+"end": 140.5
+},
+{
+"text": "It",
+"start": 141.08,
+"end": 141.16
+},
+{
+"text": "flies",
+"start": 141.17,
+"end": 141.36
+},
+{
+"text": "through",
+"start": 141.38,
+"end": 141.64
+},
+{
+"text": "water,",
+"start": 141.67,
+"end": 141.9
+},
+{
+"text": "not",
+"start": 141.93,
+"end": 142.04
+},
+{
+"text": "air.",
+"start": 142.05,
+"end": 142.2
+},
+{
+"text": "It",
+"start": 142.54,
+"end": 142.57
+},
+{
+"text": "holds",
+"start": 142.57,
+"end": 142.64
+},
+{
+"text": "its",
+"start": 142.65,
+"end": 142.69
+},
+{
+"text": "breath",
+"start": 142.69,
+"end": 142.77
+},
+{
+"text": "for",
+"start": 142.78,
+"end": 142.82
+},
+{
+"text": "six",
+"start": 142.83,
+"end": 142.87
+},
+{
+"text": "minutes.",
+"start": 142.87,
+"end": 142.98
+},
+{
+"text": "It",
+"start": 143.41,
+"end": 143.62
+},
+{
+"text": "dives",
+"start": 143.64,
+"end": 144.16
+},
+{
+"text": "100",
+"start": 144.22,
+"end": 144.54
+},
+{
+"text": "metres.",
+"start": 144.57,
+"end": 145.3
+},
+{
+"text": "This",
+"start": 146.09,
+"end": 147.49
+},
+{
+"text": "is",
+"start": 147.65,
+"end": 148.35
+},
+{
+"text": "not",
+"start": 148.43,
+"end": 149.48
+},
+{
+"text": "strange.",
+"start": 149.6,
+"end": 152.4
+},
+{
+"text": "Penguins",
+"start": 153.21,
+"end": 153.57
+},
+{
+"text": "did",
+"start": 153.61,
+"end": 153.75
+},
+{
+"text": "the",
+"start": 153.77,
+"end": 153.9
+},
+{
+"text": "same",
+"start": 153.92,
+"end": 154.1
+},
+{
+"text": "thing.",
+"start": 154.12,
+"end": 154.4
+},
+{
+"text": "They",
+"start": 154.79,
+"end": 155.16
+},
+{
+"text": "were",
+"start": 155.2,
+"end": 155.56
+},
+{
+"text": "flying",
+"start": 155.6,
+"end": 156.15
+},
+{
+"text": "birds",
+"start": 156.21,
+"end": 156.67
+},
+{
+"text": "once,",
+"start": 156.72,
+"end": 157.17
+},
+{
+"text": "too.",
+"start": 157.22,
+"end": 157.59
+},
+{
+"text": "Now",
+"start": 157.96,
+"end": 158.01
+},
+{
+"text": "while",
+"start": 158.02,
+"end": 158.11
+},
+{
+"text": "the",
+"start": 158.12,
+"end": 158.18
+},
+{
+"text": "Reef",
+"start": 158.19,
+"end": 158.26
+},
+{
+"text": "Diver",
+"start": 158.27,
+"end": 158.36
+},
+{
+"text": "rules",
+"start": 158.37,
+"end": 158.47
+},
+{
+"text": "the",
+"start": 158.48,
+"end": 158.53
+},
+{
+"text": "water,",
+"start": 158.54,
+"end": 158.65
+},
+{
+"text": "other",
+"start": 158.66,
+"end": 158.76
+},
+{
+"text": "ducks",
+"start": 158.77,
+"end": 158.86
+},
+{
+"text": "climb",
+"start": 158.87,
+"end": 158.96
+},
+{
+"text": "the",
+"start": 158.97,
+"end": 159.03
+},
+{
+"text": "cliffs.",
+"start": 159.04,
+"end": 159.17
+},
+{
+"text": "There,",
+"start": 159.68,
+"end": 159.91
+},
+{
+"text": "the",
+"start": 159.93,
+"end": 160.04
+},
+{
+"text": "wind",
+"start": 160.06,
+"end": 160.21
+},
+{
+"text": "blows",
+"start": 160.22,
+"end": 160.41
+},
+{
+"text": "all",
+"start": 160.43,
+"end": 160.55
+},
+{
+"text": "day,",
+"start": 160.56,
+"end": 160.71
+},
+{
+"text": "and",
+"start": 160.73,
+"end": 160.84
+},
+{
+"text": "the",
+"start": 160.85,
+"end": 160.96
+},
+{
+"text": "seabirds",
+"start": 160.98,
+"end": 161.28
+},
+{
+"text": "nest",
+"start": 161.31,
+"end": 161.46
+},
+{
+"text": "in",
+"start": 161.48,
+"end": 161.55
+},
+{
+"text": "peace.",
+"start": 161.56,
+"end": 161.79
+},
+{
+"text": "The",
+"start": 162.3,
+"end": 162.5
+},
+{
+"text": "ducks",
+"start": 162.52,
+"end": 162.86
+},
+{
+"text": "that",
+"start": 162.89,
+"end": 163.16
+},
+{
+"text": "ride",
+"start": 163.19,
+"end": 163.46
+},
+{
+"text": "the",
+"start": 163.49,
+"end": 163.69
+},
+{
+"text": "wind",
+"start": 163.71,
+"end": 163.98
+},
+{
+"text": "use",
+"start": 164.01,
+"end": 164.21
+},
+{
+"text": "less",
+"start": 164.24,
+"end": 164.5
+},
+{
+"text": "energy.",
+"start": 164.53,
+"end": 165.0
+},
+{
+"text": "Their",
+"start": 165.43,
+"end": 165.62
+},
+{
+"text": "wings",
+"start": 165.64,
+"end": 165.84
+},
+{
+"text": "stretch",
+"start": 165.86,
+"end": 166.13
+},
+{
+"text": "longer",
+"start": 166.16,
+"end": 166.4
+},
+{
+"text": "and",
+"start": 166.42,
+"end": 166.54
+},
+{
+"text": "thinner.",
+"start": 166.55,
+"end": 166.87
+},
+{
+"text": "Slowly,",
+"start": 167.44,
+"end": 167.86
+},
+{
+"text": "they",
+"start": 167.91,
+"end": 168.15
+},
+{
+"text": "stop",
+"start": 168.18,
+"end": 168.42
+},
+{
+"text": "landing",
+"start": 168.45,
+"end": 168.87
+},
+{
+"text": "at",
+"start": 168.91,
+"end": 169.03
+},
+{
+"text": "all.",
+"start": 169.05,
+"end": 169.29
+},
+{
+"text": "Meet",
+"start": 169.64,
+"end": 169.9
+},
+{
+"text": "the",
+"start": 169.93,
+"end": 170.13
+},
+{
+"text": "Storm",
+"start": 170.15,
+"end": 170.49
+},
+{
+"text": "Skimmer.",
+"start": 170.52,
+"end": 171.06
+},
+{
+"text": "It",
+"start": 171.53,
+"end": 171.84
+},
+{
+"text": "sleeps",
+"start": 171.87,
+"end": 172.8
+},
+{
+"text": "while",
+"start": 172.9,
+"end": 173.67
+},
+{
+"text": "it",
+"start": 173.75,
+"end": 174.06
+},
+{
+"text": "flies.",
+"start": 174.1,
+"end": 175.02
+},
+{
+"text": "It",
+"start": 175.45,
+"end": 175.54
+},
+{
+"text": "drinks",
+"start": 175.55,
+"end": 175.8
+},
+{
+"text": "seawater",
+"start": 175.83,
+"end": 176.16
+},
+{
+"text": "and",
+"start": 176.2,
+"end": 176.32
+},
+{
+"text": "drains",
+"start": 176.34,
+"end": 176.59
+},
+{
+"text": "the",
+"start": 176.62,
+"end": 176.74
+},
+{
+"text": "salt",
+"start": 176.76,
+"end": 176.93
+},
+{
+"text": "through",
+"start": 176.94,
+"end": 177.24
+},
+{
+"text": "its",
+"start": 177.27,
+"end": 177.4
+},
+{
+"text": "beak.",
+"start": 177.41,
+"end": 177.62
+},
+{
+"text": "It",
+"start": 178.06,
+"end": 178.5
+},
+{
+"text": "stays",
+"start": 178.55,
+"end": 179.63
+},
+{
+"text": "at",
+"start": 179.75,
+"end": 180.19
+},
+{
+"text": "sea",
+"start": 180.24,
+"end": 180.89
+},
+{
+"text": "for",
+"start": 180.96,
+"end": 181.61
+},
+{
+"text": "years.",
+"start": 181.69,
+"end": 182.99
+},
+{
+"text": "Frigatebirds",
+"start": 183.59,
+"end": 185.69
+},
+{
+"text": "do",
+"start": 185.92,
+"end": 186.27
+},
+{
+"text": "this",
+"start": 186.31,
+"end": 187.01
+},
+{
+"text": "today.",
+"start": 187.09,
+"end": 188.14
+},
+{
+"text": "Now",
+"start": 188.67,
+"end": 188.72
+},
+{
+"text": "while",
+"start": 188.72,
+"end": 188.79
+},
+{
+"text": "the",
+"start": 188.8,
+"end": 188.84
+},
+{
+"text": "sea",
+"start": 188.85,
+"end": 188.89
+},
+{
+"text": "and",
+"start": 188.9,
+"end": 188.94
+},
+{
+"text": "sky",
+"start": 188.95,
+"end": 188.99
+},
+{
+"text": "fill",
+"start": 188.99,
+"end": 189.05
+},
+{
+"text": "up,",
+"start": 189.06,
+"end": 189.1
+},
+{
+"text": "the",
+"start": 189.11,
+"end": 189.15
+},
+{
+"text": "forest",
+"start": 189.15,
+"end": 189.24
+},
+{
+"text": "floor",
+"start": 189.25,
+"end": 189.32
+},
+{
+"text": "stays",
+"start": 189.33,
+"end": 189.4
+},
+{
+"text": "quiet.",
+"start": 189.41,
+"end": 189.5
+},
+{
+"text": "Food",
+"start": 189.83,
+"end": 189.98
+},
+{
+"text": "is",
+"start": 190.0,
+"end": 190.08
+},
+{
+"text": "everywhere.",
+"start": 190.09,
+"end": 190.51
+},
+{
+"text": "No",
+"start": 191.02,
+"end": 191.19
+},
+{
+"text": "hunter",
+"start": 191.21,
+"end": 191.72
+},
+{
+"text": "exists.",
+"start": 191.78,
+"end": 192.38
+},
+{
+"text": "Flying",
+"start": 193.06,
+"end": 193.39
+},
+{
+"text": "costs",
+"start": 193.42,
+"end": 193.69
+},
+{
+"text": "a",
+"start": 193.72,
+"end": 193.77
+},
+{
+"text": "lot",
+"start": 193.78,
+"end": 193.94
+},
+{
+"text": "of",
+"start": 193.96,
+"end": 194.07
+},
+{
+"text": "energy,",
+"start": 194.08,
+"end": 194.46
+},
+{
+"text": "and",
+"start": 194.5,
+"end": 194.66
+},
+{
+"text": "these",
+"start": 194.68,
+"end": 194.95
+},
+{
+"text": "ducks",
+"start": 194.98,
+"end": 195.24
+},
+{
+"text": "do",
+"start": 195.27,
+"end": 195.38
+},
+{
+"text": "not",
+"start": 195.39,
+"end": 195.55
+},
+{
+"text": "need",
+"start": 195.57,
+"end": 195.79
+},
+{
+"text": "to",
+"start": 195.81,
+"end": 195.92
+},
+{
+"text": "run",
+"start": 195.93,
+"end": 196.09
+},
+{
+"text": "from",
+"start": 196.11,
+"end": 196.33
+},
+{
+"text": "anything.",
+"start": 196.35,
+"end": 196.83
+},
+{
+"text": "So",
+"start": 197.29,
+"end": 197.39
+},
+{
+"text": "the",
+"start": 197.4,
+"end": 197.54
+},
+{
+"text": "big",
+"start": 197.55,
+"end": 197.69
+},
+{
+"text": "ones",
+"start": 197.71,
+"end": 197.9
+},
+{
+"text": "win.",
+"start": 197.92,
+"end": 198.11
+},
+{
+"text": "Over",
+"start": 198.5,
+"end": 198.62
+},
+{
+"text": "millions",
+"start": 198.63,
+"end": 198.87
+},
+{
+"text": "of",
+"start": 198.89,
+"end": 198.95
+},
+{
+"text": "years,",
+"start": 198.96,
+"end": 199.13
+},
+{
+"text": "their",
+"start": 199.15,
+"end": 199.3
+},
+{
+"text": "bodies",
+"start": 199.31,
+"end": 199.49
+},
+{
+"text": "grow.",
+"start": 199.51,
+"end": 199.65
+},
+{
+"text": "Their",
+"start": 200.06,
+"end": 201.34
+},
+{
+"text": "wings",
+"start": 201.48,
+"end": 202.76
+},
+{
+"text": "shrink.",
+"start": 202.9,
+"end": 204.69
+},
+{
+"text": "Their",
+"start": 205.33,
+"end": 205.75
+},
+{
+"text": "legs",
+"start": 205.8,
+"end": 206.13
+},
+{
+"text": "get",
+"start": 206.17,
+"end": 206.42
+},
+{
+"text": "thick.",
+"start": 206.45,
+"end": 206.95
+},
+{
+"text": "Meet",
+"start": 207.61,
+"end": 208.0
+},
+{
+"text": "the",
+"start": 208.05,
+"end": 208.34
+},
+{
+"text": "Giant",
+"start": 208.37,
+"end": 208.86
+},
+{
+"text": "Waddler.",
+"start": 208.91,
+"end": 209.7
+},
+{
+"text": "It",
+"start": 210.11,
+"end": 210.37
+},
+{
+"text": "is",
+"start": 210.4,
+"end": 210.66
+},
+{
+"text": "taller",
+"start": 210.69,
+"end": 211.47
+},
+{
+"text": "than",
+"start": 211.56,
+"end": 212.08
+},
+{
+"text": "a",
+"start": 212.14,
+"end": 212.27
+},
+{
+"text": "man.",
+"start": 212.29,
+"end": 212.81
+},
+{
+"text": "It",
+"start": 213.39,
+"end": 213.49
+},
+{
+"text": "weighs",
+"start": 213.5,
+"end": 213.8
+},
+{
+"text": "as",
+"start": 213.83,
+"end": 213.93
+},
+{
+"text": "much",
+"start": 213.94,
+"end": 214.13
+},
+{
+"text": "as",
+"start": 214.16,
+"end": 214.25
+},
+{
+"text": "a",
+"start": 214.26,
+"end": 214.31
+},
+{
+"text": "horse.",
+"start": 214.32,
+"end": 214.61
+},
+{
+"text": "It",
+"start": 215.02,
+"end": 215.28
+},
+{
+"text": "cannot",
+"start": 215.3,
+"end": 216.07
+},
+{
+"text": "fly.",
+"start": 216.15,
+"end": 216.66
+},
+{
+"text": "Australia",
+"start": 217.09,
+"end": 217.32
+},
+{
+"text": "once",
+"start": 217.35,
+"end": 217.45
+},
+{
+"text": "had",
+"start": 217.46,
+"end": 217.54
+},
+{
+"text": "the",
+"start": 217.55,
+"end": 217.62
+},
+{
+"text": "same",
+"start": 217.63,
+"end": 217.74
+},
+{
+"text": "bird.",
+"start": 217.75,
+"end": 217.88
+},
+{
+"text": "Scientists",
+"start": 218.43,
+"end": 219.63
+},
+{
+"text": "call",
+"start": 219.76,
+"end": 220.25
+},
+{
+"text": "it",
+"start": 220.3,
+"end": 220.54
+},
+{
+"text": "the",
+"start": 220.57,
+"end": 220.93
+},
+{
+"text": "demon",
+"start": 220.97,
+"end": 221.57
+},
+{
+"text": "duck.",
+"start": 221.64,
+"end": 222.24
+},
+{
+"text": "And",
+"start": 222.65,
+"end": 222.87
+},
+{
+"text": "it",
+"start": 222.9,
+"end": 223.04
+},
+{
+"text": "was",
+"start": 223.06,
+"end": 223.27
+},
+{
+"text": "a",
+"start": 223.3,
+"end": 223.37
+},
+{
+"text": "real",
+"start": 223.38,
+"end": 223.67
+},
+{
+"text": "relative",
+"start": 223.7,
+"end": 224.28
+},
+{
+"text": "of",
+"start": 224.35,
+"end": 224.49
+},
+{
+"text": "ducks.",
+"start": 224.51,
+"end": 224.94
+},
+{
+"text": "But",
+"start": 225.51,
+"end": 225.66
+},
+{
+"text": "here's",
+"start": 225.68,
+"end": 225.98
+},
+{
+"text": "the",
+"start": 226.01,
+"end": 226.17
+},
+{
+"text": "part",
+"start": 226.18,
+"end": 226.38
+},
+{
+"text": "nobody",
+"start": 226.41,
+"end": 226.71
+},
+{
+"text": "expects.",
+"start": 226.74,
+"end": 227.15
+},
+{
+"text": "Every",
+"start": 227.7,
+"end": 228.2
+},
+{
+"text": "bird",
+"start": 228.25,
+"end": 228.65
+},
+{
+"text": "alive",
+"start": 228.7,
+"end": 229.2
+},
+{
+"text": "today",
+"start": 229.25,
+"end": 229.75
+},
+{
+"text": "is",
+"start": 229.81,
+"end": 230.01
+},
+{
+"text": "a",
+"start": 230.03,
+"end": 230.13
+},
+{
+"text": "dinosaur.",
+"start": 230.14,
+"end": 231.04
+},
+{
+"text": "Ducks",
+"start": 231.5,
+"end": 232.34
+},
+{
+"text": "included.",
+"start": 232.44,
+"end": 233.95
+},
+{
+"text": "And",
+"start": 234.53,
+"end": 234.63
+},
+{
+"text": "one",
+"start": 234.64,
+"end": 234.74
+},
+{
+"text": "family",
+"start": 234.75,
+"end": 234.95
+},
+{
+"text": "of",
+"start": 234.97,
+"end": 235.04
+},
+{
+"text": "ducks",
+"start": 235.05,
+"end": 235.21
+},
+{
+"text": "is",
+"start": 235.23,
+"end": 235.3
+},
+{
+"text": "about",
+"start": 235.3,
+"end": 235.47
+},
+{
+"text": "to",
+"start": 235.49,
+"end": 235.55
+},
+{
+"text": "remember",
+"start": 235.56,
+"end": 235.83
+},
+{
+"text": "that.",
+"start": 235.86,
+"end": 236.02
+},
+{
+"text": "The",
+"start": 236.38,
+"end": 236.57
+},
+{
+"text": "island",
+"start": 236.59,
+"end": 236.99
+},
+{
+"text": "is",
+"start": 237.03,
+"end": 237.17
+},
+{
+"text": "now",
+"start": 237.18,
+"end": 237.38
+},
+{
+"text": "full",
+"start": 237.4,
+"end": 237.67
+},
+{
+"text": "of",
+"start": 237.69,
+"end": 237.83
+},
+{
+"text": "chicks.",
+"start": 237.84,
+"end": 238.3
+},
+{
+"text": "Reef",
+"start": 238.67,
+"end": 238.92
+},
+{
+"text": "Diver",
+"start": 238.95,
+"end": 239.27
+},
+{
+"text": "chicks.",
+"start": 239.31,
+"end": 239.75
+},
+{
+"text": "Waddler",
+"start": 240.12,
+"end": 241.34
+},
+{
+"text": "chicks.",
+"start": 241.47,
+"end": 242.68
+},
+{
+"text": "Soft,",
+"start": 243.28,
+"end": 243.74
+},
+{
+"text": "slow,",
+"start": 243.79,
+"end": 244.25
+},
+{
+"text": "and",
+"start": 244.3,
+"end": 244.58
+},
+{
+"text": "easy",
+"start": 244.61,
+"end": 244.98
+},
+{
+"text": "to",
+"start": 245.02,
+"end": 245.2
+},
+{
+"text": "catch.",
+"start": 245.22,
+"end": 245.78
+},
+{
+"text": "Some",
+"start": 246.29,
+"end": 246.33
+},
+{
+"text": "ducks",
+"start": 246.33,
+"end": 246.37
+},
+{
+"text": "start",
+"start": 246.38,
+"end": 246.42
+},
+{
+"text": "to",
+"start": 246.43,
+"end": 246.44
+},
+{
+"text": "steal",
+"start": 246.45,
+"end": 246.49
+},
+{
+"text": "them.",
+"start": 246.49,
+"end": 246.53
+},
+{
+"text": "At",
+"start": 246.89,
+"end": 247.06
+},
+{
+"text": "first,",
+"start": 247.08,
+"end": 247.6
+},
+{
+"text": "only",
+"start": 247.65,
+"end": 248.0
+},
+{
+"text": "eggs.",
+"start": 248.03,
+"end": 248.46
+},
+{
+"text": "Then,",
+"start": 248.86,
+"end": 248.96
+},
+{
+"text": "small",
+"start": 248.97,
+"end": 249.07
+},
+{
+"text": "chicks.",
+"start": 249.08,
+"end": 249.22
+},
+{
+"text": "Then,",
+"start": 249.65,
+"end": 250.71
+},
+{
+"text": "bigger",
+"start": 250.83,
+"end": 252.12
+},
+{
+"text": "ones.",
+"start": 252.26,
+"end": 253.33
+},
+{
+"text": "The",
+"start": 253.89,
+"end": 253.96
+},
+{
+"text": "ducks",
+"start": 253.97,
+"end": 254.1
+},
+{
+"text": "that",
+"start": 254.11,
+"end": 254.21
+},
+{
+"text": "catch",
+"start": 254.22,
+"end": 254.35
+},
+{
+"text": "more,",
+"start": 254.36,
+"end": 254.49
+},
+{
+"text": "eat",
+"start": 254.5,
+"end": 254.58
+},
+{
+"text": "more.",
+"start": 254.59,
+"end": 254.71
+},
+{
+"text": "Their",
+"start": 255.09,
+"end": 255.29
+},
+{
+"text": "bills",
+"start": 255.31,
+"end": 255.5
+},
+{
+"text": "grow",
+"start": 255.53,
+"end": 255.68
+},
+{
+"text": "hooked",
+"start": 255.7,
+"end": 255.93
+},
+{
+"text": "at",
+"start": 255.96,
+"end": 256.04
+},
+{
+"text": "the",
+"start": 256.05,
+"end": 256.17
+},
+{
+"text": "tip.",
+"start": 256.18,
+"end": 256.33
+},
+{
+"text": "The",
+"start": 256.75,
+"end": 256.9
+},
+{
+"text": "edges",
+"start": 256.92,
+"end": 257.17
+},
+{
+"text": "turn",
+"start": 257.2,
+"end": 257.41
+},
+{
+"text": "sharp,",
+"start": 257.43,
+"end": 257.74
+},
+{
+"text": "like",
+"start": 257.78,
+"end": 257.98
+},
+{
+"text": "a",
+"start": 258.0,
+"end": 258.06
+},
+{
+"text": "saw.",
+"start": 258.06,
+"end": 258.27
+},
+{
+"text": "The",
+"start": 258.63,
+"end": 258.82
+},
+{
+"text": "neck",
+"start": 258.84,
+"end": 259.09
+},
+{
+"text": "gets",
+"start": 259.11,
+"end": 259.36
+},
+{
+"text": "thick.",
+"start": 259.39,
+"end": 259.76
+},
+{
+"text": "The",
+"start": 260.29,
+"end": 260.69
+},
+{
+"text": "eyes",
+"start": 260.73,
+"end": 261.25
+},
+{
+"text": "move",
+"start": 261.31,
+"end": 261.83
+},
+{
+"text": "forward.",
+"start": 261.89,
+"end": 262.94
+},
+{
+"text": "Meet",
+"start": 263.58,
+"end": 263.83
+},
+{
+"text": "the",
+"start": 263.86,
+"end": 264.04
+},
+{
+"text": "Fang",
+"start": 264.06,
+"end": 264.31
+},
+{
+"text": "Bill.",
+"start": 264.34,
+"end": 264.65
+},
+{
+"text": "It",
+"start": 265.01,
+"end": 265.08
+},
+{
+"text": "waits",
+"start": 265.09,
+"end": 265.29
+},
+{
+"text": "in",
+"start": 265.31,
+"end": 265.39
+},
+{
+"text": "the",
+"start": 265.4,
+"end": 265.52
+},
+{
+"text": "reeds.",
+"start": 265.53,
+"end": 265.77
+},
+{
+"text": "It",
+"start": 266.59,
+"end": 266.81
+},
+{
+"text": "strikes",
+"start": 266.83,
+"end": 267.59
+},
+{
+"text": "fast.",
+"start": 267.68,
+"end": 268.22
+},
+{
+"text": "Its",
+"start": 268.93,
+"end": 269.07
+},
+{
+"text": "saw-edged",
+"start": 269.08,
+"end": 269.48
+},
+{
+"text": "bill",
+"start": 269.53,
+"end": 269.71
+},
+{
+"text": "holds",
+"start": 269.73,
+"end": 269.95
+},
+{
+"text": "a",
+"start": 269.98,
+"end": 270.02
+},
+{
+"text": "slippery",
+"start": 270.03,
+"end": 270.38
+},
+{
+"text": "fish,",
+"start": 270.42,
+"end": 270.65
+},
+{
+"text": "or",
+"start": 270.67,
+"end": 270.76
+},
+{
+"text": "a",
+"start": 270.77,
+"end": 270.82
+},
+{
+"text": "struggling",
+"start": 270.82,
+"end": 271.27
+},
+{
+"text": "chick,",
+"start": 271.32,
+"end": 271.59
+},
+{
+"text": "without",
+"start": 271.62,
+"end": 271.93
+},
+{
+"text": "letting",
+"start": 271.97,
+"end": 272.28
+},
+{
+"text": "go.",
+"start": 272.31,
+"end": 272.45
+},
+{
+"text": "Mergansers",
+"start": 273.32,
+"end": 273.8
+},
+{
+"text": "have",
+"start": 273.86,
+"end": 274.05
+},
+{
+"text": "the",
+"start": 274.07,
+"end": 274.21
+},
+{
+"text": "same",
+"start": 274.23,
+"end": 274.42
+},
+{
+"text": "bill",
+"start": 274.44,
+"end": 274.64
+},
+{
+"text": "today.",
+"start": 274.66,
+"end": 274.95
+},
+{
+"text": "And",
+"start": 275.46,
+"end": 275.56
+},
+{
+"text": "an",
+"start": 275.57,
+"end": 275.64
+},
+{
+"text": "extinct",
+"start": 275.65,
+"end": 275.88
+},
+{
+"text": "seabird",
+"start": 275.91,
+"end": 276.14
+},
+{
+"text": "called",
+"start": 276.17,
+"end": 276.37
+},
+{
+"text": "Pelagornis",
+"start": 276.39,
+"end": 276.72
+},
+{
+"text": "had",
+"start": 276.76,
+"end": 276.86
+},
+{
+"text": "real",
+"start": 276.87,
+"end": 277.01
+},
+{
+"text": "bony",
+"start": 277.02,
+"end": 277.16
+},
+{
+"text": "teeth.",
+"start": 277.17,
+"end": 277.37
+},
+{
+"text": "Now",
+"start": 278.25,
+"end": 278.36
+},
+{
+"text": "the",
+"start": 278.37,
+"end": 278.49
+},
+{
+"text": "island",
+"start": 278.5,
+"end": 278.72
+},
+{
+"text": "has",
+"start": 278.74,
+"end": 278.85
+},
+{
+"text": "a",
+"start": 278.87,
+"end": 278.9
+},
+{
+"text": "predator.",
+"start": 278.91,
+"end": 279.24
+},
+{
+"text": "And",
+"start": 279.74,
+"end": 279.95
+},
+{
+"text": "every",
+"start": 279.98,
+"end": 280.33
+},
+{
+"text": "other",
+"start": 280.37,
+"end": 280.73
+},
+{
+"text": "duck",
+"start": 280.77,
+"end": 281.06
+},
+{
+"text": "is",
+"start": 281.09,
+"end": 281.23
+},
+{
+"text": "in",
+"start": 281.25,
+"end": 281.39
+},
+{
+"text": "danger.",
+"start": 281.41,
+"end": 281.91
+},
+{
+"text": "The",
+"start": 282.85,
+"end": 283.4
+},
+{
+"text": "Fang",
+"start": 283.46,
+"end": 284.19
+},
+{
+"text": "Bill",
+"start": 284.27,
+"end": 285.0
+},
+{
+"text": "hunts.",
+"start": 285.08,
+"end": 286.18
+},
+{
+"text": "So",
+"start": 287.28,
+"end": 287.43
+},
+{
+"text": "the",
+"start": 287.44,
+"end": 287.66
+},
+{
+"text": "others",
+"start": 287.69,
+"end": 288.13
+},
+{
+"text": "must",
+"start": 288.18,
+"end": 288.48
+},
+{
+"text": "change,",
+"start": 288.51,
+"end": 289.03
+},
+{
+"text": "or",
+"start": 289.09,
+"end": 289.24
+},
+{
+"text": "disappear.",
+"start": 289.25,
+"end": 290.0
+},
+{
+"text": "One",
+"start": 290.81,
+"end": 290.92
+},
+{
+"text": "group",
+"start": 290.93,
+"end": 291.12
+},
+{
+"text": "of",
+"start": 291.14,
+"end": 291.21
+},
+{
+"text": "ducks",
+"start": 291.22,
+"end": 291.41
+},
+{
+"text": "lives",
+"start": 291.43,
+"end": 291.61
+},
+{
+"text": "on",
+"start": 291.63,
+"end": 291.71
+},
+{
+"text": "open",
+"start": 291.72,
+"end": 291.87
+},
+{
+"text": "ground,",
+"start": 291.88,
+"end": 292.14
+},
+{
+"text": "where",
+"start": 292.17,
+"end": 292.36
+},
+{
+"text": "there",
+"start": 292.38,
+"end": 292.56
+},
+{
+"text": "is",
+"start": 292.58,
+"end": 292.66
+},
+{
+"text": "nowhere",
+"start": 292.67,
+"end": 292.93
+},
+{
+"text": "to",
+"start": 292.96,
+"end": 293.03
+},
+{
+"text": "hide.",
+"start": 293.04,
+"end": 293.22
+},
+{
+"text": "Those",
+"start": 293.79,
+"end": 293.99
+},
+{
+"text": "that",
+"start": 294.01,
+"end": 294.17
+},
+{
+"text": "scream",
+"start": 294.18,
+"end": 294.42
+},
+{
+"text": "early,",
+"start": 294.44,
+"end": 294.68
+},
+{
+"text": "and",
+"start": 294.71,
+"end": 294.82
+},
+{
+"text": "fight",
+"start": 294.84,
+"end": 295.03
+},
+{
+"text": "hard,",
+"start": 295.05,
+"end": 295.25
+},
+{
+"text": "survive.",
+"start": 295.27,
+"end": 295.59
+},
+{
+"text": "Their",
+"start": 296.42,
+"end": 296.66
+},
+{
+"text": "wings",
+"start": 296.69,
+"end": 296.92
+},
+{
+"text": "grow",
+"start": 296.95,
+"end": 297.14
+},
+{
+"text": "a",
+"start": 297.16,
+"end": 297.21
+},
+{
+"text": "sharp",
+"start": 297.21,
+"end": 297.45
+},
+{
+"text": "bony",
+"start": 297.48,
+"end": 297.67
+},
+{
+"text": "spur",
+"start": 297.69,
+"end": 297.88
+},
+{
+"text": "at",
+"start": 297.9,
+"end": 297.99
+},
+{
+"text": "the",
+"start": 298.0,
+"end": 298.15
+},
+{
+"text": "wrist.",
+"start": 298.16,
+"end": 298.45
+},
+{
+"text": "Their",
+"start": 299.11,
+"end": 299.34
+},
+{
+"text": "voices",
+"start": 299.36,
+"end": 299.63
+},
+{
+"text": "grow",
+"start": 299.66,
+"end": 299.84
+},
+{
+"text": "loud",
+"start": 299.86,
+"end": 300.04
+},
+{
+"text": "and",
+"start": 300.06,
+"end": 300.19
+},
+{
+"text": "harsh.",
+"start": 300.21,
+"end": 300.48
+},
+{
+"text": "Meet",
+"start": 301.31,
+"end": 301.65
+},
+{
+"text": "the",
+"start": 301.69,
+"end": 301.94
+},
+{
+"text": "Spur",
+"start": 301.96,
+"end": 302.3
+},
+{
+"text": "Duck.",
+"start": 302.34,
+"end": 302.76
+},
+{
+"text": "It",
+"start": 303.52,
+"end": 303.57
+},
+{
+"text": "screams",
+"start": 303.58,
+"end": 303.76
+},
+{
+"text": "the",
+"start": 303.78,
+"end": 303.86
+},
+{
+"text": "moment",
+"start": 303.87,
+"end": 304.02
+},
+{
+"text": "a",
+"start": 304.04,
+"end": 304.06
+},
+{
+"text": "hunter",
+"start": 304.07,
+"end": 304.22
+},
+{
+"text": "appears.",
+"start": 304.24,
+"end": 304.45
+},
+{
+"text": "Every",
+"start": 305.26,
+"end": 305.5
+},
+{
+"text": "duck",
+"start": 305.53,
+"end": 305.72
+},
+{
+"text": "in",
+"start": 305.74,
+"end": 305.84
+},
+{
+"text": "the",
+"start": 305.85,
+"end": 306.0
+},
+{
+"text": "valley",
+"start": 306.01,
+"end": 306.3
+},
+{
+"text": "hears",
+"start": 306.33,
+"end": 306.57
+},
+{
+"text": "it.",
+"start": 306.6,
+"end": 306.74
+},
+{
+"text": "Then",
+"start": 307.68,
+"end": 307.89
+},
+{
+"text": "the",
+"start": 307.91,
+"end": 308.08
+},
+{
+"text": "whole",
+"start": 308.09,
+"end": 308.36
+},
+{
+"text": "flock",
+"start": 308.39,
+"end": 308.66
+},
+{
+"text": "charges.",
+"start": 308.69,
+"end": 309.12
+},
+{
+"text": "The",
+"start": 310.08,
+"end": 310.3
+},
+{
+"text": "spurs",
+"start": 310.33,
+"end": 310.7
+},
+{
+"text": "rip.",
+"start": 310.74,
+"end": 311.04
+},
+{
+"text": "A",
+"start": 311.8,
+"end": 311.82
+},
+{
+"text": "Fang",
+"start": 311.83,
+"end": 311.91
+},
+{
+"text": "Bill",
+"start": 311.92,
+"end": 312.01
+},
+{
+"text": "learns",
+"start": 312.02,
+"end": 312.15
+},
+{
+"text": "to",
+"start": 312.16,
+"end": 312.2
+},
+{
+"text": "stay",
+"start": 312.21,
+"end": 312.29
+},
+{
+"text": "away.",
+"start": 312.3,
+"end": 312.41
+},
+{
+"text": "Horned",
+"start": 313.07,
+"end": 313.19
+},
+{
+"text": "screamers",
+"start": 313.21,
+"end": 313.39
+},
+{
+"text": "fight",
+"start": 313.41,
+"end": 313.51
+},
+{
+"text": "like",
+"start": 313.52,
+"end": 313.6
+},
+{
+"text": "this",
+"start": 313.61,
+"end": 313.69
+},
+{
+"text": "today.",
+"start": 313.7,
+"end": 313.83
+},
+{
+"text": "Now",
+"start": 314.54,
+"end": 314.7
+},
+{
+"text": "line",
+"start": 314.72,
+"end": 314.92
+},
+{
+"text": "them",
+"start": 314.95,
+"end": 315.16
+},
+{
+"text": "all",
+"start": 315.18,
+"end": 315.34
+},
+{
+"text": "up.",
+"start": 315.35,
+"end": 315.51
+},
+{
+"text": "The",
+"start": 316.32,
+"end": 316.43
+},
+{
+"text": "Reef",
+"start": 316.45,
+"end": 316.59
+},
+{
+"text": "Diver.",
+"start": 316.61,
+"end": 316.83
+},
+{
+"text": "The",
+"start": 317.63,
+"end": 317.73
+},
+{
+"text": "Storm",
+"start": 317.74,
+"end": 317.91
+},
+{
+"text": "Skimmer.",
+"start": 317.93,
+"end": 318.2
+},
+{
+"text": "The",
+"start": 319.21,
+"end": 319.39
+},
+{
+"text": "Giant",
+"start": 319.42,
+"end": 319.73
+},
+{
+"text": "Waddler.",
+"start": 319.77,
+"end": 320.27
+},
+{
+"text": "The",
+"start": 320.81,
+"end": 321.03
+},
+{
+"text": "Fang",
+"start": 321.06,
+"end": 321.37
+},
+{
+"text": "Bill.",
+"start": 321.4,
+"end": 321.78
+},
+{
+"text": "The",
+"start": 322.38,
+"end": 322.62
+},
+{
+"text": "Spur",
+"start": 322.65,
+"end": 322.96
+},
+{
+"text": "Duck.",
+"start": 323.0,
+"end": 323.4
+},
+{
+"text": "Five",
+"start": 324.35,
+"end": 324.7
+},
+{
+"text": "different",
+"start": 324.74,
+"end": 325.53
+},
+{
+"text": "birds.",
+"start": 325.62,
+"end": 326.15
+},
+{
+"text": "Five",
+"start": 326.93,
+"end": 327.21
+},
+{
+"text": "different",
+"start": 327.24,
+"end": 327.88
+},
+{
+"text": "bodies.",
+"start": 327.95,
+"end": 328.45
+},
+{
+"text": "Five",
+"start": 329.01,
+"end": 329.11
+},
+{
+"text": "different",
+"start": 329.12,
+"end": 329.35
+},
+{
+"text": "lives.",
+"start": 329.37,
+"end": 329.52
+},
+{
+"text": "None",
+"start": 330.46,
+"end": 330.68
+},
+{
+"text": "of",
+"start": 330.71,
+"end": 330.82
+},
+{
+"text": "them",
+"start": 330.83,
+"end": 331.06
+},
+{
+"text": "can",
+"start": 331.08,
+"end": 331.25
+},
+{
+"text": "breed",
+"start": 331.27,
+"end": 331.55
+},
+{
+"text": "with",
+"start": 331.58,
+"end": 331.8
+},
+{
+"text": "each",
+"start": 331.83,
+"end": 332.05
+},
+{
+"text": "other",
+"start": 332.08,
+"end": 332.36
+},
+{
+"text": "anymore.",
+"start": 332.39,
+"end": 332.84
+},
+{
+"text": "They",
+"start": 333.92,
+"end": 334.05
+},
+{
+"text": "are",
+"start": 334.06,
+"end": 334.16
+},
+{
+"text": "no",
+"start": 334.17,
+"end": 334.24
+},
+{
+"text": "longer",
+"start": 334.24,
+"end": 334.44
+},
+{
+"text": "one",
+"start": 334.46,
+"end": 334.56
+},
+{
+"text": "species.",
+"start": 334.57,
+"end": 334.83
+},
+{
+"text": "They",
+"start": 335.19,
+"end": 335.38
+},
+{
+"text": "are",
+"start": 335.4,
+"end": 335.54
+},
+{
+"text": "five.",
+"start": 335.56,
+"end": 335.79
+},
+{
+"text": "And",
+"start": 336.67,
+"end": 336.73
+},
+{
+"text": "they",
+"start": 336.74,
+"end": 336.82
+},
+{
+"text": "all",
+"start": 336.83,
+"end": 336.89
+},
+{
+"text": "began",
+"start": 336.9,
+"end": 337.0
+},
+{
+"text": "as",
+"start": 337.01,
+"end": 337.05
+},
+{
+"text": "two",
+"start": 337.06,
+"end": 337.12
+},
+{
+"text": "ducks",
+"start": 337.13,
+"end": 337.23
+},
+{
+"text": "in",
+"start": 337.24,
+"end": 337.28
+},
+{
+"text": "a",
+"start": 337.29,
+"end": 337.31
+},
+{
+"text": "broken",
+"start": 337.31,
+"end": 337.43
+},
+{
+"text": "crate.",
+"start": 337.45,
+"end": 337.57
+},
+{
+"text": "No",
+"start": 338.3,
+"end": 338.39
+},
+{
+"text": "one",
+"start": 338.4,
+"end": 338.53
+},
+{
+"text": "planned",
+"start": 338.55,
+"end": 338.86
+},
+{
+"text": "this.",
+"start": 338.9,
+"end": 339.12
+},
+{
+"text": "No",
+"start": 340.1,
+"end": 340.39
+},
+{
+"text": "one",
+"start": 340.42,
+"end": 340.85
+},
+{
+"text": "pushed",
+"start": 340.9,
+"end": 341.75
+},
+{
+"text": "it.",
+"start": 341.85,
+"end": 342.27
+},
+{
+"text": "It",
+"start": 342.89,
+"end": 342.9
+},
+{
+"text": "only",
+"start": 342.9,
+"end": 342.92
+},
+{
+"text": "needed",
+"start": 342.92,
+"end": 342.94
+},
+{
+"text": "time,",
+"start": 342.94,
+"end": 342.96
+},
+{
+"text": "and",
+"start": 342.97,
+"end": 342.98
+},
+{
+"text": "a",
+"start": 342.98,
+"end": 342.98
+},
+{
+"text": "reason",
+"start": 342.98,
+"end": 343.0
+},
+{
+"text": "to",
+"start": 343.01,
+"end": 343.01
+},
+{
+"text": "change.",
+"start": 343.02,
+"end": 343.04
+},
+{
+"text": "The",
+"start": 343.37,
+"end": 343.39
+},
+{
+"text": "ducks",
+"start": 343.39,
+"end": 343.42
+},
+{
+"text": "you",
+"start": 343.43,
+"end": 343.45
+},
+{
+"text": "see",
+"start": 343.45,
+"end": 343.47
+},
+{
+"text": "on",
+"start": 343.48,
+"end": 343.49
+},
+{
+"text": "a",
+"start": 343.49,
+"end": 343.5
+},
+{
+"text": "pond",
+"start": 343.5,
+"end": 343.53
+},
+{
+"text": "today",
+"start": 343.53,
+"end": 343.57
+},
+{
+"text": "are",
+"start": 343.57,
+"end": 343.59
+},
+{
+"text": "the",
+"start": 343.59,
+"end": 343.61
+},
+{
+"text": "same",
+"start": 343.62,
+"end": 343.65
+},
+{
+"text": "story.",
+"start": 343.65,
+"end": 343.69
+},
+{
+"text": "Just",
+"start": 344.34,
+"end": 344.42
+},
+{
+"text": "earlier",
+"start": 344.43,
+"end": 344.56
+},
+{
+"text": "in",
+"start": 344.57,
+"end": 344.61
+},
+{
+"text": "the",
+"start": 344.62,
+"end": 344.67
+},
+{
+"text": "middle",
+"start": 344.68,
+"end": 344.79
+},
+{
+"text": "of",
+"start": 344.8,
+"end": 344.84
+},
+{
+"text": "it.",
+"start": 344.85,
+"end": 344.9
+},
+{
+"text": "And",
+"start": 345.82,
+"end": 345.95
+},
+{
+"text": "most",
+"start": 345.97,
+"end": 346.14
+},
+{
+"text": "people",
+"start": 346.16,
+"end": 346.43
+},
+{
+"text": "haven't",
+"start": 346.46,
+"end": 346.77
+},
+{
+"text": "even",
+"start": 346.81,
+"end": 346.99
+},
+{
+"text": "noticed",
+"start": 347.01,
+"end": 347.32
+},
+{
+"text": "yet.",
+"start": 347.35,
+"end": 347.53
+}
+]

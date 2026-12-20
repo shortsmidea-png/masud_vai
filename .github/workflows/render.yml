@@ -8,18 +8,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {s: '00000', r: '0-86'}
-          - {s: '00087', r: '87-173'}
           - {s: '00174', r: '174-260'}
           - {s: '00261', r: '261-347'}
           - {s: '00348', r: '348-434'}
           - {s: '00435', r: '435-521'}
           - {s: '00522', r: '522-608'}
           - {s: '00609', r: '609-695'}
-          - {s: '00696', r: '696-782'}
           - {s: '01827', r: '1827-1913'}
-          - {s: '01914', r: '1914-2000'}
-          - {s: '02001', r: '2001-2087'}
           - {s: '05742', r: '5742-5828'}
           - {s: '05829', r: '5829-5915'}
           - {s: '05916', r: '5916-6002'}
@@ -33,8 +28,6 @@ jobs:
           - {s: '09222', r: '9222-9308'}
           - {s: '09309', r: '9309-9395'}
           - {s: '09396', r: '9396-9482'}
-          - {s: '09483', r: '9483-9569'}
-          - {s: '09570', r: '9570-9656'}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -42,9 +35,9 @@ jobs:
           node-version: 20
       - run: npm install --no-audit --no-fund
       - run: |
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3; do
             rm -f chunk.mp4
-            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --timeout=240000 --browser-executable=/usr/bin/google-chrome; then break; fi
+            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --timeout=600000 --browser-executable=/usr/bin/google-chrome; then break; fi
             echo "attempt $i failed, retrying"; sleep 5
           done
           test -f chunk.mp4
@@ -73,11 +66,17 @@ jobs:
           pattern: chunk-*
           run-id: 50613476947
           github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: chunks3
+          pattern: chunk-*
+          run-id: 50619721717
+          github-token: ${{ github.token }}
       - run: |
           python3 - <<'PY'
           import os,re
           T=10427; cand={}
-          for root in ('chunks','chunks2'):
+          for root in ('chunks','chunks2','chunks3'):
            for d in os.listdir(root):
               p=f'{root}/{d}/chunk.mp4'
               if not os.path.exists(p): continue

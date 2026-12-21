@@ -1,0 +1,24 @@
+name: Publish release
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          name: FINAL-VIDEO
+          path: final
+          run-id: 50739137967
+          github-token: ${{ github.token }}
+      - run: |
+          cp final/Island-Evolution-2-Ducks.mp4 Island-Evolution-2-Ducks-FULL.mp4
+          ffmpeg -y -loglevel error -i final/Island-Evolution-2-Ducks.mp4 -c:v libx264 -crf 24 -preset medium -maxrate 3M -bufsize 6M -c:a aac -b:a 128k -movflags +faststart Island-Evolution-2-Ducks-SMALL.mp4
+          ls -la *.mp4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1 Island-Evolution-2-Ducks-FULL.mp4 Island-Evolution-2-Ducks-SMALL.mp4 --repo ${{ github.repository }} --title "2 Ducks - 50 Million Years" --notes "FULL = original quality. SMALL = smaller file for uploading."

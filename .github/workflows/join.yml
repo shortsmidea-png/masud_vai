@@ -1,0 +1,71 @@
+name: Join video
+on: workflow_dispatch
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          path: new
+          pattern: chunk-f*
+          run-id: 50723014788
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: r1
+          pattern: chunk-*
+          run-id: 50603291772
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: r2
+          pattern: chunk-*
+          run-id: 50613476947
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: r3
+          pattern: chunk-*
+          run-id: 50619721717
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: r4
+          pattern: chunk-*
+          run-id: 50661159537
+          github-token: ${{ github.token }}
+      - run: |
+          python3 - <<'PY'
+          import os,re,subprocess
+          T=10427; full={}; low={}
+          for root in ('new','r1','r2','r3','r4'):
+           if not os.path.isdir(root): continue
+           for d in os.listdir(root):
+              p=f'{root}/{d}/chunk.mp4'
+              if not os.path.exists(p): continue
+              m=re.match(r'(chunk|lowres)-f?(\d+)-(\d+)-(\d+)$',d)
+              if m: s,e=int(m[3]),int(m[4])
+              else:
+                  n=int(d.split('-')[1]); s=n*522; e=min(T-1,s+521)
+              tgt=low if d.startswith('lowres') else full
+              if s not in tgt or e>tgt[s][1]: tgt[s]=(p,e)
+          pos=0; out=[]
+          while pos<T:
+              if pos in full: p,e=full[pos]
+              elif pos in low:
+                  p,e=low[pos]; q=p.replace('chunk.mp4','up.mp4')
+                  subprocess.run(['ffmpeg','-y','-loglevel','error','-i',p,'-vf','scale=1920:1080:flags=lanczos,format=yuv420p','-c:v','libx264','-crf','16','-preset','veryfast',q],check=True)
+                  p=q; print('LOWRES',pos,e)
+              else: raise SystemExit(f'missing frames at {pos}')
+              out.append(f"file '{os.getcwd()}/{p}'"); pos=e+1
+          open('list.txt','w').write('\n'.join(out)); print(len(out),'pieces')
+          PY
+          ffmpeg -y -f concat -safe 0 -i list.txt -vf scale=1920:1080,format=yuv420p -c:v libx264 -crf 17 -preset veryfast -r 30 silent.mp4
+          ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 silent.mp4
+          ffmpeg -y -i silent.mp4 -i public/audio/voiceover.mp3 -i public/audio/sfx.mp3 -filter_complex "[2:a]volume=0.55[s];[1:a][s]amix=inputs=2:duration=first:normalize=0[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest Island-Evolution-2-Ducks.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FINAL-VIDEO
+          path: Island-Evolution-2-Ducks.mp4

@@ -3,31 +3,29 @@ on: workflow_dispatch
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
         include:
-          - {s: '00174', r: '174-260'}
-          - {s: '00261', r: '261-347'}
-          - {s: '00348', r: '348-434'}
-          - {s: '00435', r: '435-521'}
-          - {s: '00522', r: '522-608'}
-          - {s: '00609', r: '609-695'}
-          - {s: '01827', r: '1827-1913'}
-          - {s: '05742', r: '5742-5828'}
-          - {s: '05829', r: '5829-5915'}
-          - {s: '05916', r: '5916-6002'}
-          - {s: '06264', r: '6264-6350'}
-          - {s: '06351', r: '6351-6437'}
-          - {s: '06438', r: '6438-6524'}
-          - {s: '06525', r: '6525-6611'}
-          - {s: '06612', r: '6612-6698'}
-          - {s: '06699', r: '6699-6785'}
-          - {s: '09135', r: '9135-9221'}
-          - {s: '09222', r: '9222-9308'}
-          - {s: '09309', r: '9309-9395'}
-          - {s: '09396', r: '9396-9482'}
+          - {n: 'chunk-f00522-522-550', r: '522-550', sc: '1', c: '1'}
+          - {n: 'lowres-00522-522-550', r: '522-550', sc: '0.5', c: '2'}
+          - {n: 'chunk-f00551-551-579', r: '551-579', sc: '1', c: '1'}
+          - {n: 'lowres-00551-551-579', r: '551-579', sc: '0.5', c: '2'}
+          - {n: 'chunk-f00580-580-608', r: '580-608', sc: '1', c: '1'}
+          - {n: 'lowres-00580-580-608', r: '580-608', sc: '0.5', c: '2'}
+          - {n: 'chunk-f06264-6264-6292', r: '6264-6292', sc: '1', c: '1'}
+          - {n: 'lowres-06264-6264-6292', r: '6264-6292', sc: '0.5', c: '2'}
+          - {n: 'chunk-f06293-6293-6321', r: '6293-6321', sc: '1', c: '1'}
+          - {n: 'lowres-06293-6293-6321', r: '6293-6321', sc: '0.5', c: '2'}
+          - {n: 'chunk-f06322-6322-6350', r: '6322-6350', sc: '1', c: '1'}
+          - {n: 'lowres-06322-6322-6350', r: '6322-6350', sc: '0.5', c: '2'}
+          - {n: 'chunk-f09309-9309-9337', r: '9309-9337', sc: '1', c: '1'}
+          - {n: 'lowres-09309-9309-9337', r: '9309-9337', sc: '0.5', c: '2'}
+          - {n: 'chunk-f09338-9338-9366', r: '9338-9366', sc: '1', c: '1'}
+          - {n: 'lowres-09338-9338-9366', r: '9338-9366', sc: '0.5', c: '2'}
+          - {n: 'chunk-f09367-9367-9395', r: '9367-9395', sc: '1', c: '1'}
+          - {n: 'lowres-09367-9367-9395', r: '9367-9395', sc: '0.5', c: '2'}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,62 +33,81 @@ jobs:
           node-version: 20
       - run: npm install --no-audit --no-fund
       - run: |
-          for i in 1 2 3; do
+          for i in 1 2; do
             rm -f chunk.mp4
-            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --timeout=600000 --browser-executable=/usr/bin/google-chrome; then break; fi
+            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --scale=${{ matrix.sc }} --muted --gl=swangle --concurrency=${{ matrix.c }} --timeout=420000 --browser-executable=/usr/bin/google-chrome; then break; fi
             echo "attempt $i failed, retrying"; sleep 5
           done
           test -f chunk.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: chunk-f${{ matrix.s }}-${{ matrix.r }}
+          name: ${{ matrix.n }}
           path: chunk.mp4
   join:
     needs: render
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          path: chunks
-          pattern: chunk-*
+          path: new
+          pattern: '*-f*'
       - uses: actions/download-artifact@v4
         with:
-          path: chunks
+          path: new
+          pattern: lowres-*
+      - uses: actions/download-artifact@v4
+        with:
+          path: r1
           pattern: chunk-*
           run-id: 50603291772
           github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
-          path: chunks2
+          path: r2
           pattern: chunk-*
           run-id: 50613476947
           github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
-          path: chunks3
+          path: r3
           pattern: chunk-*
           run-id: 50619721717
           github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: r4
+          pattern: chunk-*
+          run-id: 50661159537
+          github-token: ${{ github.token }}
       - run: |
           python3 - <<'PY'
-          import os,re
-          T=10427; cand={}
-          for root in ('chunks','chunks2','chunks3'):
+          import os,re,subprocess
+          T=10427; full={}; low={}
+          for root in ('new','r1','r2','r3','r4'):
+           if not os.path.isdir(root): continue
            for d in os.listdir(root):
               p=f'{root}/{d}/chunk.mp4'
               if not os.path.exists(p): continue
-              m=re.match(r'chunk-f(\d+)-(\d+)-(\d+)$',d)
-              if m: s,e=int(m[2]),int(m[3])
+              m=re.match(r'(chunk|lowres)-f?(\d+)-(\d+)-(\d+)$',d)
+              if m: s,e=int(m[3]),int(m[4])
               else:
                   n=int(d.split('-')[1]); s=n*522; e=min(T-1,s+521)
-              if s not in cand or e>cand[s][1]: cand[s]=(p,e)
+              tgt=low if d.startswith('lowres') else full
+              if s not in tgt or e>tgt[s][1]: tgt[s]=(p,e)
           pos=0; out=[]
           while pos<T:
-              p,e=cand[pos]; out.append(f"file '{os.getcwd()}/{p}'"); pos=e+1
-          open('list.txt','w').write('\n'.join(out)); print(len(out),'chunks')
+              if pos in full: p,e=full[pos]
+              elif pos in low:
+                  p,e=low[pos]; q=p.replace('chunk.mp4','up.mp4')
+                  subprocess.run(['ffmpeg','-y','-loglevel','error','-i',p,'-vf','scale=1920:1080:flags=lanczos,format=yuv420p','-c:v','libx264','-crf','16','-preset','veryfast',q],check=True)
+                  p=q; print('LOWRES',pos,e)
+              else: raise SystemExit(f'missing frames at {pos}')
+              out.append(f"file '{os.getcwd()}/{p}'"); pos=e+1
+          open('list.txt','w').write('\n'.join(out)); print(len(out),'pieces')
           PY
-          ffmpeg -y -f concat -safe 0 -i list.txt -c copy silent.mp4
+          ffmpeg -y -f concat -safe 0 -i list.txt -vf scale=1920:1080,format=yuv420p -c:v libx264 -crf 17 -preset veryfast -r 30 silent.mp4
           ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 silent.mp4
           ffmpeg -y -i silent.mp4 -i public/audio/voiceover.mp3 -i public/audio/sfx.mp3 -filter_complex "[2:a]volume=0.55[s];[1:a][s]amix=inputs=2:duration=first:normalize=0[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest Island-Evolution-2-Ducks.mp4
       - uses: actions/upload-artifact@v4

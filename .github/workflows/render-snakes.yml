@@ -1,0 +1,111 @@
+name: Render snakes
+on:
+  workflow_dispatch:
+    inputs:
+      chunk:
+        description: frames per chunk
+        default: '240'
+      only:
+        description: 'optional: comma list of chunk start frames to render (empty = all)'
+        default: ''
+      total:
+        description: total frames
+        default: '21064'
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'PY'
+          import json,os
+          c=int('${{ inputs.chunk }}'); T=int('${{ inputs.total }}'); only='${{ inputs.only }}'.strip()
+          want=set(int(x) for x in only.split(',') if x.strip()) if only else None
+          inc=[]
+          s=0
+          while s<T:
+              e=min(T-1,s+c-1)
+              if want is None or s in want:
+                  inc.append({'n':f'chunk-{s:05d}-{e:05d}','r':f'{s}-{e}'})
+              s+=c
+          open(os.environ['GITHUB_OUTPUT'],'a').write('matrix='+json.dumps({'include':inc})+'\n')
+          print(len(inc),'chunks')
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    defaults:
+      run:
+        working-directory: snakes
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-audit --no-fund
+      - run: |
+          for i in 1 2; do
+            rm -f chunk.mp4
+            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --timeout=600000 --browser-executable=/usr/bin/google-chrome --log=error; then break; fi
+            echo "attempt $i failed, retrying"; sleep 5
+          done
+          test -f chunk.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.n }}
+          path: snakes/chunk.mp4
+  join:
+    needs: render
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          path: new
+          pattern: chunk-*
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p prev
+          for id in $(gh run list --workflow render-snakes.yml --limit 30 --json databaseId,conclusion,status --jq '.[] | select(.databaseId != ${{ github.run_id }}) | .databaseId'); do
+            gh run download $id -D prev/$id -p 'chunk-*' 2>/dev/null || true
+          done
+          ls prev | head
+      - run: |
+          python3 - <<'PY'
+          import os,re,glob
+          T=int('${{ inputs.total }}'); best={}
+          roots=['new']+sorted(glob.glob('prev/*'),reverse=True)
+          for root in roots:
+              for d in os.listdir(root):
+                  m=re.match(r'chunk-(\d+)-(\d+)$',d)
+                  p=f'{root}/{d}/chunk.mp4'
+                  if m and os.path.exists(p):
+                      s,e=int(m[1]),int(m[2])
+                      if s not in best: best[s]=(p,e)
+          pos=0; out=[]
+          while pos<T:
+              if pos not in best: raise SystemExit(f'missing frames at {pos}')
+              p,e=best[pos]; out.append(f"file '{os.getcwd()}/{p}'"); pos=e+1
+          open('list.txt','w').write('\n'.join(out)); print(len(out),'pieces')
+          PY
+          ffmpeg -y -f concat -safe 0 -i list.txt -c copy silent.mp4
+          ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 silent.mp4
+          ffmpeg -y -i silent.mp4 -i snakes/public/audio/voiceover.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest Island-Evolution-2-Snakes.mp4
+          ls -la Island-Evolution-2-Snakes.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FINAL-SNAKES
+          path: Island-Evolution-2-Snakes.mp4

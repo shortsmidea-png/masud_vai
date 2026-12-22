@@ -53,7 +53,7 @@ jobs:
       - run: |
           for i in 1 2; do
             rm -f chunk.mp4
-            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --timeout=600000 --browser-executable=/usr/bin/google-chrome --log=error; then break; fi
+            if npx remotion render Video chunk.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --timeout=2400000 --browser-executable=/usr/bin/google-chrome --log=error; then break; fi
             echo "attempt $i failed, retrying"; sleep 5
           done
           test -f chunk.mp4

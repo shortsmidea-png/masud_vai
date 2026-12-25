@@ -12,7 +12,7 @@ jobs:
         with:
           name: FINAL-CAPY
           path: final
-          run-id: 51492845977
+          run-id: 51782830759
           github-token: ${{ github.token }}
       - run: |
           cp final/Island-Evolution-3-2-Capybaras.mp4 Island-Evolution-3-2-Capybaras-FULL.mp4
@@ -23,4 +23,5 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          gh release delete v3 --repo ${{ github.repository }} --cleanup-tag --yes || true
           gh release create v3 Island-Evolution-3-2-Capybaras-FULL.mp4 Island-Evolution-3-2-Capybaras-SMALL.mp4 --repo ${{ github.repository }} --title "2 Capybaras - 50 Million Years" --notes "FULL = original quality. SMALL = smaller file for uploading."

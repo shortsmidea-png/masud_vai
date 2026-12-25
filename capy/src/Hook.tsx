@@ -263,7 +263,7 @@ const RaftSea: React.FC<{mode: 'day' | 'sunset'}> = ({mode}) => {
       <Raft position={[0, 0.0, 0]} rotY={0.5} t={t} bob={1.2} />
       <Capy spec={M} position={[-0.45, 0.17, 0.1]} rotY={0.9} pose={{t, walk: 0, headPitch: 0.25 + 0.1 * Math.sin(t), crouch: 0.7}} />
       <Capy spec={F} position={[0.5, 0.17, 0.2]} rotY={2.5} pose={{t, walk: 0, headPitch: 0.3, crouch: 0.7}} />
-      <Cam t={t} pos={sun ? [Math.sin(ang) * 14, 2.4 + t * 0.2, Math.cos(ang) * 14] : [Math.sin(ang) * 6, 1.5 + t * 0.05, Math.cos(ang) * 6]} target={[0, 0.5, 0]} fov={sun ? 36 : 42} />
+      <Cam t={t} pos={sun ? [Math.sin(0.5 + t * 0.14) * (4.6 + t * 0.35), 0.75 + t * 0.12, Math.cos(0.5 + t * 0.14) * (4.6 + t * 0.35)] : [Math.sin(ang) * 6, 1.5 + t * 0.05, Math.cos(ang) * 6]} target={[0, 0.45, 0]} fov={sun ? 40 : 42} />
     </Stage>
   );
 };
